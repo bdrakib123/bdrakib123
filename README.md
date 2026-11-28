@@ -20,9 +20,9 @@
 
 ---
 
-## `01 / ABOUT`
+## About me
 
-Hey! I'm **Rakib Hasan** — a student and developer from Bangladesh. I enjoy building Messenger bots, APIs, automation tools, and web experiences. I like taking an idea apart, understanding how it works, and turning it into something useful.
+I'm **Rakib Hasan**, a student and developer from Bangladesh. I spend most of my time learning by building — especially Messenger bots, APIs, automation tools and web projects.
 
 - 🔭 **Currently building:** Bot systems, APIs & web projects
 - 🌱 **Currently learning:** JavaScript, Node.js and backend development
@@ -31,7 +31,7 @@ Hey! I'm **Rakib Hasan** — a student and developer from Bangladesh. I enjoy bu
 
 > “Build with curiosity. Improve with consistency.”
 
-## `02 / TECH STACK`
+## Tech stack
 
 <div align="center">
 
@@ -39,7 +39,7 @@ Hey! I'm **Rakib Hasan** — a student and developer from Bangladesh. I enjoy bu
 
 </div>
 
-## `03 / GITHUB ANALYTICS`
+## GitHub activity
 
 <div align="center">
 
@@ -50,7 +50,7 @@ Hey! I'm **Rakib Hasan** — a student and developer from Bangladesh. I enjoy bu
 
 </div>
 
-## `04 / FEATURED PROJECT`
+## Featured project
 
 <div align="center">
 
@@ -60,7 +60,7 @@ Hey! I'm **Rakib Hasan** — a student and developer from Bangladesh. I enjoy bu
 
 </div>
 
-## `05 / TROPHIES & ACHIEVEMENTS`
+## Achievements
 
 <div align="center">
 
@@ -68,7 +68,7 @@ Hey! I'm **Rakib Hasan** — a student and developer from Bangladesh. I enjoy bu
 
 </div>
 
-## `06 / LET'S CONNECT`
+## Find me online
 
 <div align="center">
 
