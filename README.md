@@ -1,184 +1,85 @@
-# PLEASE SILENT BABY
-<img src="https://i.postimg.cc/1tkJksW1/sunghoon-enhypen.jpg" width="100%"/>
+<!--
+  RAKIB HASAN • GitHub Profile
+  Premium dark / cyan / violet edition
+-->
 
 <div align="center">
 
-<h1>⚡ RAKIB HASAN ⚡</h1>
-<h3>☆ AKAIMA ☆</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:070B18,45:101B3D,100:00D9FF&text=RAKIB%20HASAN&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=BUILDING%20DIGITAL%20EXPERIENCES&descAlignY=58&descSize=15&animation=fadeIn" width="100%" />
 
-<!-- Dynamic Typing Text -->
-<img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=32&duration=3000&pause=1000&color=00FFCC&center=true&vCenter=true&width=900&lines=HACKER+%E2%80%A2+DESIGNER+%E2%80%A2+FRONTEND+DEVELOPER;BUILDING+THE+FUTURE+OF+DIGITAL+IDENTITY;WELCOME+TO+THE+CYBER+REALM+OF+AKAIMA;NEON+CODE+%E2%9C%A6+LUXURY+VIBES" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=48E5FF&center=true&vCenter=true&width=760&lines=Student+%7C+Developer+%7C+Builder;JavaScript+%E2%80%A2+Node.js+%E2%80%A2+APIs;Turning+ideas+into+working+projects;Always+learning.+Always+building." alt="Typing intro" />
 
-<br/>
+<p>
+  <a href="https://github.com/bdrakib123"><img src="https://img.shields.io/badge/GitHub-bdrakib123-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.facebook.com/hoon420"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+  <a href="https://www.instagram.com/hoon420"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=bdrakib123&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS" />
+</p>
 
-<!-- Badges -->
-<img src="https://img.shields.io/badge/CYBER%20STATUS-SUPER%20PREMIUM%20MODE-ff00ff?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cyber Status"/>
-<img src="https://komarev.com/ghpvc/?username=bdrakib123&label=PROFILE+VIEWS&color=00ffff&style=for-the-badge" alt="Profile Views"/>
+</div>
+
+---
+
+## `01 / ABOUT`
+
+Hey! I'm **Rakib Hasan** — a student and developer from Bangladesh. I enjoy building Messenger bots, APIs, automation tools, and web experiences. I like taking an idea apart, understanding how it works, and turning it into something useful.
+
+- 🔭 **Currently building:** Bot systems, APIs & web projects
+- 🌱 **Currently learning:** JavaScript, Node.js and backend development
+- 🧩 **Interested in:** Automation, open source, UI design & problem solving
+- ⚡ **Mindset:** Learn → Build → Improve → Repeat
+
+> “Build with curiosity. Improve with consistency.”
+
+## `02 / TECH STACK`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=js,nodejs,html,css,react,tailwind,mongodb,git,github,figma&perline=5&theme=dark" />
+
+</div>
+
+## `03 / GITHUB ANALYTICS`
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=bdrakib123&show_icons=true&rank_icon=github&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=48E5FF&icon_color=8B5CF6&text_color=C9D1D9" />
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com?user=bdrakib123&theme=transparent&hide_border=true&background=0D1117&ring=48E5FF&fire=8B5CF6&currStreakLabel=48E5FF&sideLabels=C9D1D9&dates=8B949E" />
+
+<img width="54%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bdrakib123&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=48E5FF&text_color=C9D1D9" />
+
+</div>
+
+## `04 / FEATURED PROJECT`
+
+<div align="center">
+
+<a href="https://github.com/bdrakib123/rakib-api">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=bdrakib123&repo=rakib-api&theme=transparent&hide_border=true&bg_color=0D1117&title_color=48E5FF&icon_color=8B5CF6&text_color=C9D1D9" />
+</a>
+
+</div>
+
+## `05 / TROPHIES & ACHIEVEMENTS`
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=bdrakib123&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=10&margin-h=10" />
+
+</div>
+
+## `06 / LET'S CONNECT`
+
+<div align="center">
+
+<a href="https://github.com/bdrakib123"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-161B22?style=for-the-badge&logo=github" /></a>
+<a href="https://www.facebook.com/hoon420"><img src="https://img.shields.io/badge/Facebook-Say%20hello-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+<a href="https://www.instagram.com/hoon420"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 
 <br/><br/>
 
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00D9FF,50:101B3D,100:070B18" width="100%" />
 
----
-
-## 🧬 Digital Identity
-
-```json
-{
-  "Name": "Rakib Hasan",
-  "Alias": "☆ Akaima ☆",
-  "Country": "Bangladesh",
-  "Role": "Frontend Dev + Creative Designer",
-  "Theme": "Cyber x Luxury x Pro",
-  "Vision": "Global Personal Brand"
-}
-```
-
-> "I don't just write code, I design experiences."
-
----
-
-## 🔮 Super Skills Matrix
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,git,github,figma&theme=dark" />
-
-</div>
-
----
-
-## 📈 Performance Dashboard
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bdrakib123&show_icons=true&theme=radical&hide_border=true" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=bdrakib123&theme=radical&hide_border=true" />
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bdrakib123&layout=compact&theme=radical&hide_border=true" />
-
-</div>
-
----
-
-## 🏆 Elite Achievements
-
-<img src="https://github-profile-trophy.vercel.app/?username=bdrakib123&theme=tokyonight&no-frame=true&row=1&margin-w=15" />
-
----
-
-## 💎 Signature Project
-
-<p align="center">
-<a href="https://github.com/bdrakib123/rakib-api">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=bdrakib123&repo=rakib-api&theme=synthwave" />
-</a>
-</p>
-
----
-
-## 🧍 Personal Profile
-
-* 👤 Name : ☆ HAFIZ NUR RAKIB ☆
-* 📚 Education : STUDY
-* ❤️ Relationship : Complicated
-* ☪ Religion : ISLAM
-* 🚀 Dream : Top Global Developer
-
----
-
-## 🌐 Cyber Contact Zone
-
-<p align="center">
-<a href="https://github.com/bdrakib123"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.facebook.com/hoon420"><img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
-<a href="https://www.instagram.com/hoon420"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-</p>
-
----
-
-## 🌀 Live Visual Experience
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
-
-<div align="center">
-
-### 💠 CYBER RAKIB ZONE 💠
-
-<img src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=18&center=true&color=00ff00&width=700&lines=This+Profile+Is+Not+Normal;It+Is+A+Digital+Universe;Welcome+To+The+Next+Level" />
-
-</div>
-
----
-
-<div align="center">
-
-<h2>🛡️ LEGENDARY MODE ENABLED</h2>
-<p>Designed with 💎 Vision by Rakib Hasan</p>
-
-</div>
-
----
-
-<div align="center">
-
-### 🌠 NEON MOTION ANIMATION
-
-<img src="https://readme-typing-svg.demolab.com/?font=Orbitron&size=22&duration=2000&pause=500&color=39FF14&center=true&vCenter=true&width=800&lines=SYSTEM+BOOTING...;NEON+MOTION+ACTIVATED;CYBER+RAKIB+ONLINE;WELCOME+TO+THE+FUTURE" />
-
-</div>
-
----
-
-## 🧠 AI STYLE PROFILE
-
-<div align="center" style="border:1px solid #00ffcc; border-radius:12px; padding:15px; background:linear-gradient(135deg,#020617,#000000);">
-
-✨ <b>AI CORE SYSTEM</b> ✨
-
-Personality : <b>Visionary Developer</b>  
-Design DNA : <b>Futuristic + Intelligent + Bold</b>  
-Core Mode  : <b>AI-Driven Creativity</b>  
-Brain Loop : <b>Learn → Build → Innovate → Dominate</b>  
-Signature : <b>Digital Excellence</b>
-
-</div>
-
----
-
-## 🌍 Portfolio Website Version
-
-🚀 Full Interactive Portfolio Concept:
-
-* Live Neon Hero Section
-* Smooth Scroll Animation
-* Cyber Gradient Background
-* Project Showcases
-* Contact Terminal Form
-
-🔗 Suggested Domain Concept:
-
-```
-https://cyberrakib.dev
-https://rakibhasan.tech
-```
-
----
-
-## 👑 VIP SIGNATURE DESIGN
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com/?font=Great+Vibes&size=26&color=FFD700&center=true&width=600&lines=VIP+SIGNATURE+OF+RAKIB+HASAN;DIGITAL+ROYALTY+EDITION;EXCLUSIVE+PERSONAL+BRAND" />
-
-</div>
-
----
-
-<div align="center">
-
-<h2>🛡️ LEGENDARY MODE ENABLED</h2>
-<h3>👑 VIP AI CYBER BRAND 👑</h3>
-<p>Designed with ⚡ Vision & 💎 Prestige by Rakib Hasan</p>
+<sub>Designed with focus & curiosity by **Rakib Hasan** · Bangladesh 🇧🇩</sub>
 
 </div>
